@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self'; media-src 'self' mediastream:; style-src 'unsafe-inline'">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0A1533;color:#fff;font:15px sans-serif}
+video,canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#etat{position:absolute;left:0;right:0;top:45%;padding:16px;text-align:center}
+</style>
+</head>
+<body>
+<video id="video" muted playsinline aria-label="Caméra"></video>
+<canvas id="calque" aria-label="Objets détectés"></canvas>
+<div id="etat">Chargement du modèle…</div>
+<script type="module" src="live.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+*.apk
+*.aab
+# Ne jamais publier de clé de signature
+*.jks
+*.keystore
+keystore.properties
+.DS_Store

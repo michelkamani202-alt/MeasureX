@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self'; style-src 'unsafe-inline'">
+<style>
+html,body{margin:0;height:100%;background:#0A1533;color:#fff;font:15px sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center}
+canvas{max-width:100%;max-height:100%;display:none}
+#etat{padding:16px;text-align:center}
+</style>
+</head>
+<body>
+<div id="etat">Chargement du modèle…</div>
+<canvas id="vue" aria-label="Photo avec les points du corps"></canvas>
+<script type="module" src="posture.js"></script>
+</body>
+</html>

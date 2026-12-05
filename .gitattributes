@@ -1,0 +1,10 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.tflite binary
+*.task binary
+*.wasm binary
+*.mjs -text
+app/src/main/assets/web/wasm/*.js -text

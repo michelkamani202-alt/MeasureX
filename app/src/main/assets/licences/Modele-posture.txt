@@ -1,0 +1,5 @@
+posture.task — modèles BlazePose (détecteur et points du corps « full ») de Google.
+Source : paquet npm officiel @mediapipe/pose 0.5.1675469404, licence Apache 2.0.
+Modification par MEASUREX AI : ajout de la métadonnée TFLite « NormalizationOptions » et regroupement
+dans un fichier .task (script tools/pose_task.py). Les poids des modèles ne sont pas modifiés.
+Le texte de la licence Apache 2.0 est dans MediaPipe-LICENSE.txt.
